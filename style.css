@@ -55,6 +55,8 @@ video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:20px;
 figcaption{margin-top:14px;font-size:16px;color:var(--soft)}
 section{margin-top:clamp(56px,7vw,96px);padding-bottom:24px}
 section h2{margin:0;font-size:clamp(28px,3vw,38px)}
+section h3{margin:36px 0 0;font-size:22px}
+section h3+dl{margin-top:16px}
 section>p{max-width:60ch;margin-top:26px;color:var(--soft)}
 dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 40px;margin:26px 0 0}
 dl div{border-top:2px solid var(--ink);padding-top:12px}

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Glance by Gary Wang</title>
+<meta name="description" content="Glance is a free Mac app that looks at your screen when you ask and helps with the problem on it.">
+<meta name="theme-color" content="#f3eee2">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23221d18'/%3E%3Cpath d='M44 24a14 14 0 1 0 2 10H33' fill='none' stroke='%23f3eee2' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="tool">
+  <nav class="top" aria-label="Main">
+    <a class="btn" href="./#home"><svg class="line" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.500 5.500 8 12l6.500 6.500"/></svg>Gary Wang</a>
+    <a class="btn app" href="murmur.html"><svg viewBox="0 0 56 56" aria-hidden="true"><rect width="56" height="56" rx="16" fill="#221d18"/><g fill="#ff7a59"><rect x="12" y="23" width="4" height="10" rx="2"/><rect x="19" y="16" width="4" height="24" rx="2"/><rect x="26" y="20" width="4" height="16" rx="2"/><rect x="33" y="13" width="4" height="30" rx="2"/><rect x="40" y="22" width="4" height="12" rx="2"/></g></svg>Murmur</a>
+  </nav>
+  <div class="info">
+    <div>
+      <h1>Glance</h1>
+      <p class="big">Stuck on something? Click, and it looks at your screen and helps.</p>
+      <p>Glance is a small button that floats on your screen. It gives you the answer and the steps to get there.</p>
+      <h2>What it does</h2>
+      <ul>
+        <li>Helps with the whole window, or just the part you drag a box around</li>
+        <li>Lets you hold the button and ask out loud</li>
+        <li>Can open apps, click and type for you</li>
+        <li>Asks before risky steps, like sending or deleting</li>
+        <li>Lets you change its name, colors, size, place and shortcuts</li>
+      </ul>
+      <h2>Good to know</h2>
+      <ul>
+        <li>It uses your own Claude account. Pictures of your screen and your words go to Claude.</li>
+        <li>It looks only when you ask, or while it's doing a job for you.</li>
+        <li>It can make mistakes, so watch it while it works.</li>
+        <li>The app is free, but it needs a paid Claude account. You build it yourself with a few steps.</li>
+      </ul>
+      <p class="go"><a class="btn main" href="https://github.com/GaryWang2300/glance">Get it on GitHub</a><a class="btn" href="https://github.com/GaryWang2300/glance#how-to-set-it-up">How to set it up</a></p>
+    </div>
+    <figure>
+      <video controls playsinline preload="metadata" poster="video/glance.jpg" width="1920" height="1080" aria-label="Athena shows how Glance works"><source src="video/glance.mp4" type="video/mp4"></video>
+      <button class="btn main" id="sound" type="button" hidden>Turn on sound</button>
+      <figcaption>Athena is an AI voice. The video is a demo with made-up examples.</figcaption>
+    </figure>
+  </div>
+  <section aria-labelledby="specs">
+    <h2 id="specs">What your computer needs</h2>
+    <dl>
+      <div><dt>Computer</dt><dd>A Mac with Apple silicon (M1 or later). Intel Macs haven't been tested.</dd></div>
+      <div><dt>System</dt><dd>macOS 26 or later</dd></div>
+      <div><dt>Free space</dt><dd>About 1 GB to build it, plus Apple's build tools and Claude Code. Talking to it adds about 450 MB.</dd></div>
+      <div><dt>Claude</dt><dd>Claude Code with a paid Claude plan, or a Console account that pays for what you use. The free plan doesn't work.</dd></div>
+      <div><dt>Microphone</dt><dd>Only if you want to talk to it</dd></div>
+      <div><dt>Internet</dt><dd>Always, because Claude answers online</dd></div>
+      <div><dt>To build it</dt><dd>Xcode 26 or later, or Apple's Command Line Tools with a macOS 26 SDK. Both are free.</dd></div>
+    </dl>
+    <p>It doesn't work on Windows, Linux, phones or tablets. I've only tested it on one Mac, with an M5 Pro chip and 24 GB of memory.</p>
+  </section>
+</main>
+<script src="video.js"></script>
+</body>
+</html>

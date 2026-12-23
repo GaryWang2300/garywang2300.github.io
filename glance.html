@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Glance by Gary Wang</title>
-<meta name="description" content="Glance is a free Mac app that looks at your screen when you ask and helps with the problem on it. A Windows and Linux version is being tested.">
+<meta name="description" content="Glance is a free app that looks at your screen when you ask and helps with the problem on it, for Mac, with an early version for Windows and Linux.">
 <meta name="theme-color" content="#f3eee2">
 <meta name="color-scheme" content="light">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23221d18'/%3E%3Cpath d='M44 24a14 14 0 1 0 2 10H33' fill='none' stroke='%23f3eee2' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
@@ -34,10 +34,10 @@
         <li>It uses your own Claude account. Pictures of your screen and your words go to Claude.</li>
         <li>It looks only when you ask, or while it's doing a job for you.</li>
         <li>It can make mistakes, so watch it while it works.</li>
-        <li>The app is free, but it needs a paid Claude account. You build it yourself with a few steps.</li>
-        <li>A simpler Windows and Linux version is being tested. It looks and explains, but it can't click, type or open things for you.</li>
+        <li>The app is free, but it needs a paid Claude account. You set it up yourself with a few steps.</li>
+        <li>The Windows and Linux version is new and simpler. It looks, explains and points, but it can't click, type or open things for you.</li>
       </ul>
-      <p class="go"><a class="btn main" href="https://github.com/GaryWang2300/glance">Get it on GitHub</a><a class="btn" href="https://github.com/GaryWang2300/glance#how-to-set-it-up">Set up on Mac</a></p>
+      <p class="go"><a class="btn main" href="https://github.com/GaryWang2300/glance">Get it on GitHub</a><a class="btn" href="https://github.com/GaryWang2300/glance#how-to-set-it-up">Set up on Mac</a><a class="btn" href="https://github.com/GaryWang2300/glance/blob/windows-linux/windows-linux/README.md">Set up on Windows or Linux</a></p>
     </div>
     <figure>
       <video controls playsinline preload="metadata" poster="video/glance.jpg" width="1920" height="1080" aria-label="Athena shows how Glance works"><source src="video/glance.mp4" type="video/mp4"></video>
@@ -58,13 +58,16 @@
       <div><dt>To build it</dt><dd>Xcode 26 or later, or Apple's Command Line Tools with a macOS 26 SDK. Both are free.</dd></div>
     </dl>
     <p>I've only tested it on one Mac, with an M5 Pro chip and 24 GB of memory.</p>
-    <h3>Windows and Linux (not ready yet)</h3>
+    <h3>Windows and Linux (experimental)</h3>
     <dl>
-      <div><dt>Windows</dt><dd>The shortcut and drawing a box work in tests. The floating button and talking to it don't yet.</dd></div>
-      <div><dt>Linux</dt><dd>Asking for help with the shortcut doesn't work in tests yet.</dd></div>
-      <div><dt>It will need</dt><dd>Python 3.11 or later, Claude Code with a paid Claude account, and internet. Talking to it adds about 650 MB.</dd></div>
+      <div><dt>Computer</dt><dd>A Windows or Linux computer. The Linux steps are for Ubuntu and Debian.</dd></div>
+      <div><dt>Claude</dt><dd>Claude Code with a paid Claude account, the same as on a Mac</dd></div>
+      <div><dt>Python</dt><dd>3.11 or later, which is free</dd></div>
+      <div><dt>Free space</dt><dd>Room for Claude Code, Python and the app's parts. Talking to it adds about 650 MB.</dd></div>
+      <div><dt>Internet</dt><dd>Always, because Claude answers online</dd></div>
+      <div><dt>Download</dt><dd><a href="https://github.com/GaryWang2300/glance/archive/refs/heads/windows-linux.zip">Get the ZIP file</a>, then open its “windows-linux” folder</dd></div>
     </dl>
-    <p>You can <a href="https://github.com/GaryWang2300/glance/tree/windows-linux/windows-linux">follow the work on GitHub</a>. It has only run on GitHub's test computers, never on a real Windows or Linux computer. It doesn't work on phones or tablets.</p>
+    <p>It has only run on GitHub's test computers so far, never on a real Windows or Linux computer. On Linux with Wayland, you take the screenshot yourself and copy it for Glance. It doesn't work on phones or tablets.</p>
   </section>
 </main>
 <script src="video.js"></script>
